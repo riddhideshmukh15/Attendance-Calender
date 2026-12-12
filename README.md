@@ -1,91 +1,74 @@
-# 📅 Attendance Management System
+# Attendance Management System
 
-A simple **Python beginner project** that records a student's daily attendance and calculates their attendance percentage.
+## About the Project
+The Attendance Management System is a beginner-friendly Python project designed to manage student attendance efficiently. It allows users to record daily attendance, update attendance records, view student details, and generate attendance reports.
 
-## 🚀 Features
+The system supports three attendance statuses: Present, Absent, and Late.
 
-* 👤 Enter student name
-* 📅 Enter month
-* 📆 Enter number of days
-* ✅ Mark attendance as Present
-* ❌ Mark attendance as Absent
-* 🕐 Mark attendance as Late
-* 🔒 Validates attendance input
-* 📊 Calculates attendance percentage
-* 🎓 Shows eligibility status
-* 📋 Displays a complete attendance calendar
+## Features
+- **Add Student Attendance:** Enter student name, month, and daily attendance.
+- **Multiple Students:** Maintain attendance records for multiple students.
+- **View All Attendance:** Display attendance records of all students.
+- **Update Attendance:** Modify previously entered attendance for any day.
+- **Generate Attendance Report:** Calculate attendance statistics for individual students.
+- **Attendance Percentage:** Calculate attendance percentage automatically.
+- **Eligibility Checker:** Check whether a student meets the minimum 75% attendance requirement.
+- **Late Attendance:** Late attendance is counted as half a present day.
 
-## 🛠️ Technologies Used
+## Technologies Used
+- Python 3
+- Lists
+- Dictionaries
+- Loops
+- Conditional Statements
+- String Methods
+- User Input
+- List Methods
 
-* Python
-* Lists
-* Loops
-* Conditional Statements
-* User Input
-* String Methods
-* Basic Calculations
-
-## ▶️ How to Run
+## How to Run the Project
 
 1. Install Python on your computer.
 2. Download or clone this repository.
-3. Open the project folder in Command Prompt or VS Code.
-4. Run:
+3. Open the project folder in VS Code or any Python editor.
+4. Run the Python file:
 
 ```bash
 python attendance.py
 ```
 
-## 📌 Attendance Rules
+## Attendance Calculation
 
-* **P** = Present
-* **A** = Absent
-* **L** = Late
-* Late attendance is counted as **50% attendance** in this project.
-* **75% or above** → Eligible
-* **Below 75%** → Short Attendance
+The system calculates attendance using the following formula:
 
-## 💡 Example
+**Effective Attendance = Present Days + (Late Days × 0.5)**
+
+**Attendance Percentage = (Effective Attendance / Total Days) × 100**
+
+A student with 75% or more attendance is considered Eligible.
+
+## Sample Output
 
 ```text
 ===== ATTENDANCE MANAGEMENT SYSTEM =====
 
-Enter Student Name: Riddhi
-Enter Month: September
-Enter Number of Days: 5
-
-Day 1 - Present (P) / Absent (A) / Late (L): P
-Day 2 - Present (P) / Absent (A) / Late (L): P
-Day 3 - Present (P) / Absent (A) / Late (L): A
-Day 4 - Present (P) / Absent (A) / Late (L): L
-Day 5 - Present (P) / Absent (A) / Late (L): P
-
-===== ATTENDANCE REPORT =====
-Student: Riddhi
-Present: 3
-Absent: 1
-Late: 1
-Attendance: 70.0 %
-Status: Short Attendance
+1. Add Student Attendance
+2. View All Attendance
+3. Update Attendance
+4. Generate Attendance Report
+5. Exit
 ```
 
-## 🎯 Learning Goals
+## Future Improvements
+- Save attendance records permanently using file handling.
+- Add student ID or roll number.
+- Generate monthly attendance summaries.
+- Add a feature to delete student records.
 
-This project helped me practice:
+## Learning Outcome
+Through this project, I practised Python fundamentals, including lists, dictionaries, loops, conditional statements, and data management.
 
-* `for` loops
-* `while` loops
-* Lists
-* `if-elif-else`
-* `.append()`
-* `.count()`
-* `.upper()`
-* User input
-* Percentage calculations
-
-## 👩‍💻 Author
-
-**Riddhi Deshmukh**
+This project helped me understand how Python can be used to develop simple real-world management systems.
 
 ---
-
+Author
+**Riddhi Deshmukh**
